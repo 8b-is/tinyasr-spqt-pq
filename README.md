@@ -29,7 +29,7 @@ tags:
 
 # `eightb/tinyasr-spqt-pq` — TinyASR-SPQT-PQ (`en-es-it-pt`)
 
-**Source Code:** [github.com/8b-is/tinyasr-spqt-pq](https://github.com/8b-is/tinyasr-spqt-pq) · [git.8s.is/8b-is/tinyasr-spqt-pq](https://git.8s.is/8b-is/tinyasr-spqt-pq) · **Weights & Model Card:** [huggingface.co/eightb/tinyasr-spqt-pq](https://huggingface.co/eightb/tinyasr-spqt-pq)
+**Source Code:** [github.com/8b-is/tinyasr-spqt-pq](https://github.com/8b-is/tinyasr-spqt-pq) · **Weights & Model Card:** [huggingface.co/eightb/tinyasr-spqt-pq](https://huggingface.co/eightb/tinyasr-spqt-pq)
 
 > **What `PQ` means here:** **`PQ` = `p/q` — exact whole-number fractions** (like `1/3` instead of floating-point `0.3333333333333333`), **not** post-quantum cryptography. Everything in `tinyasr-pq-augment` runs with zero floating-point instructions (`FP_OPS = 0`).
 
