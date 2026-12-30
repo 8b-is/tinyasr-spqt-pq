@@ -29,7 +29,9 @@ tags:
 
 # `eightb/tinyasr-spqt-pq` — TinyASR-SPQT-PQ (`en-es-it-pt`)
 
-**`TinyASR-SPQT-PQ`** augments [`TelegramMessenger/TinyASR`](https://huggingface.co/TelegramMessenger/TinyASR) ([`dkaraush/tinyasr`](https://github.com/dkaraush/tinyasr), Apache-2.0) with **8b-is**'s zero-float (`FP_OPS = 0`) Rust runtime stack and **Base-243 SPQT / Phoenix-2** ternary weight compression:
+> **What `PQ` means here:** **`PQ` = `p/q` — exact whole-number fractions** (like `1/3` instead of floating-point `0.3333333333333333`), **not** post-quantum cryptography. Everything in `tinyasr-pq-augment` runs with zero floating-point instructions (`FP_OPS = 0`).
+
+**`TinyASR-SPQT-PQ`** builds on [`TelegramMessenger/TinyASR`](https://huggingface.co/TelegramMessenger/TinyASR) ([`dkaraush/tinyasr`](https://github.com/dkaraush/tinyasr), Apache-2.0) — augmenting it with **8b-is**'s zero-float (`FP_OPS = 0`) Rust runtime stack and **Base-243 SPQT / Phoenix-2** ternary weight compression. On pure 47-second post-training quantization (no retraining), our flagship `33.27 MB` `.pqta.gz` **beats Telegram's QAT INT4 on Italian (`9.77%` vs `11.05%` WER)** while modestly trailing their full-dataset QAT INT4 on English, Spanish, and Portuguese (exact 4-language table below).
 
 1. **SPQT Base-243 & 2-Plane `Phoenix-2` Weight Containers (`PQTA01`)** — Packs balanced ternary weights `{-1, 0, +1}` at `5 trits/byte` (`0..=242`, `1.60 bpw` per plane / `3.20 bpw` for 2-plane residual `Phoenix-2`) with Q24 integer scales (`1.0 = 2^24`), per-tensor IEEE-802.3 CRC32 verification, and pure-integer IEEE-754 bit decoding (`FP_OPS = 0`).
 2. **Zero-Float `PQ-VAD` Pre-Gate (`baye-ear-core` + `NoiseDetector` + `MarineSalience`)** — `#![no_std]`, `#![forbid(unsafe_code)]`, `#![deny(clippy::float_arithmetic)]` streaming 16 kHz acoustic gate (`EarAnalyzer` state `< 256 B` vs `2.20 MB` Silero ONNX) running **`2.13×` faster** than Silero VAD (`4,152×` realtime), skipping **`66.97%`** of Silero chunks on sparse speech streams while **improving 15-clip WER (`10.45% → 9.25%`)**.
