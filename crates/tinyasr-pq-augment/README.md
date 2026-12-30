@@ -2,7 +2,7 @@
 
 Pure-Rust, zero-float (`#![no_std]`, `#![forbid(unsafe_code)]`, `#![deny(clippy::float_arithmetic)]`) runtime augmentation crate for [`TelegramMessenger/TinyASR`](https://huggingface.co/TelegramMessenger/TinyASR) (`dkaraush/tinyasr`, Apache-2.0).
 
-- **Source Code:** [github.com/8b-is/tinyasr-spqt-pq](https://github.com/8b-is/tinyasr-spqt-pq)
+- **Source Code:** [git.8s.is/8b-is/tinyasr-spqt-pq](https://git.8s.is/8b-is/tinyasr-spqt-pq) · [github.com/8b-is/tinyasr-spqt-pq](https://github.com/8b-is/tinyasr-spqt-pq)
 - **Model Weights (`.pqta.gz`):** [huggingface.co/eightb/tinyasr-spqt-pq](https://huggingface.co/eightb/tinyasr-spqt-pq)
 
 ## Modules
