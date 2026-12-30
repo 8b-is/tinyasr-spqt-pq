@@ -140,9 +140,14 @@ See [`SHA256SUMS.txt`](SHA256SUMS.txt):
 
 ## Quick Start & Reproduction
 
-### 1. Download a Model & Verify Checksums
+### 1. Clone the Repo (Code Only, ~80 KB) & Download a Model
 
 ```bash
+# Clone code, scripts & benchmarks without pulling all 136 MB of LFS weights upfront:
+GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://huggingface.co/eightb/tinyasr-spqt-pq
+cd tinyasr-spqt-pq
+
+# Download the flagship model + checksums and verify SHA-256:
 hf download eightb/tinyasr-spqt-pq models/en-es-it-pt-phoenix2-g128.pqta.gz SHA256SUMS.txt --local-dir .
 grep phoenix2-g128 SHA256SUMS.txt | sha256sum -c -
 gunzip -k models/en-es-it-pt-phoenix2-g128.pqta.gz
@@ -151,10 +156,11 @@ gunzip -k models/en-es-it-pt-phoenix2-g128.pqta.gz
 ### 2. Test & Lint the Zero-Float `#![no_std]` Rust Crate
 
 ```bash
-# Clone upstream tinyasr engine for the benchmark harness:
-git clone https://github.com/dkaraush/tinyasr.git upstream/dkaraush-tinyasr
+# Sparse-clone only the Rust source of upstream tinyasr (~355 KB wire transfer instead of 2 GB full repo):
+git clone --depth 1 --filter=blob:none --sparse https://github.com/dkaraush/tinyasr.git upstream/dkaraush-tinyasr
+git -C upstream/dkaraush-tinyasr sparse-checkout set src include
 
-# Verify zero-float #![no_std] core crate + workspace bench harness:
+# Verify zero-float #![no_std] core crate + workspace bench harness (Rust >= 1.85):
 cargo test -p tinyasr-pq-augment --no-default-features
 cargo test --workspace
 cargo clippy -p tinyasr-pq-augment --no-default-features --all-targets -- -D warnings
