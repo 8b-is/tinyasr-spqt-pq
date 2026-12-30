@@ -3,6 +3,8 @@ name = "tinyasr-pq-bench"
 version = "0.1.0"
 edition = "2024"
 license = "Apache-2.0"
+repository = "https://github.com/8b-is/tinyasr-spqt-pq"
+homepage = "https://huggingface.co/eightb/tinyasr-spqt-pq"
 description = "Benchmark & verification harness running upstream tinyasr against PQ-VAD, PQTA01 SPQT, and QuantTern"
 
 [dependencies]

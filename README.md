@@ -29,6 +29,8 @@ tags:
 
 # `eightb/tinyasr-spqt-pq` — TinyASR-SPQT-PQ (`en-es-it-pt`)
 
+**Source Code:** [github.com/8b-is/tinyasr-spqt-pq](https://github.com/8b-is/tinyasr-spqt-pq) · [git.8s.is/8b-is/tinyasr-spqt-pq](https://git.8s.is/8b-is/tinyasr-spqt-pq) · **Weights & Model Card:** [huggingface.co/eightb/tinyasr-spqt-pq](https://huggingface.co/eightb/tinyasr-spqt-pq)
+
 > **What `PQ` means here:** **`PQ` = `p/q` — exact whole-number fractions** (like `1/3` instead of floating-point `0.3333333333333333`), **not** post-quantum cryptography. Everything in `tinyasr-pq-augment` runs with zero floating-point instructions (`FP_OPS = 0`).
 
 **`TinyASR-SPQT-PQ`** builds on [`TelegramMessenger/TinyASR`](https://huggingface.co/TelegramMessenger/TinyASR) ([`dkaraush/tinyasr`](https://github.com/dkaraush/tinyasr), Apache-2.0) — augmenting it with **8b-is**'s zero-float (`FP_OPS = 0`) Rust runtime stack and **Base-243 SPQT / Phoenix-2** ternary weight compression. On pure 47-second post-training quantization (no retraining), our flagship `33.27 MB` `.pqta.gz` **beats Telegram's QAT INT4 on Italian (`9.77%` vs `11.05%` WER)** while modestly trailing their full-dataset QAT INT4 on English, Spanish, and Portuguese (exact 4-language table below).
@@ -140,14 +142,14 @@ See [`SHA256SUMS.txt`](SHA256SUMS.txt):
 
 ## Quick Start & Reproduction
 
-### 1. Clone the Repo (Code Only, ~80 KB) & Download a Model
+### 1. Clone the Code Repo (`~80 KB`) & Download a Model
 
 ```bash
-# Clone code, scripts & benchmarks without pulling all 136 MB of LFS weights upfront:
-GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://huggingface.co/eightb/tinyasr-spqt-pq
+# Clone the lightweight Rust crates, scripts & benchmarks from GitHub:
+git clone https://github.com/8b-is/tinyasr-spqt-pq.git
 cd tinyasr-spqt-pq
 
-# Download the flagship model + checksums and verify SHA-256:
+# Download the flagship model + checksums from Hugging Face and verify SHA-256:
 hf download eightb/tinyasr-spqt-pq models/en-es-it-pt-phoenix2-g128.pqta.gz SHA256SUMS.txt --local-dir .
 grep phoenix2-g128 SHA256SUMS.txt | sha256sum -c -
 gunzip -k models/en-es-it-pt-phoenix2-g128.pqta.gz
@@ -156,7 +158,7 @@ gunzip -k models/en-es-it-pt-phoenix2-g128.pqta.gz
 ### 2. Test & Lint the Zero-Float `#![no_std]` Rust Crate
 
 ```bash
-# Sparse-clone only the Rust source of upstream tinyasr (~355 KB wire transfer instead of 2 GB full repo):
+# Sparse-clone only the Rust source of upstream tinyasr (~355 KB wire transfer instead of 2 GB full repo; verified against c2e03f26):
 git clone --depth 1 --filter=blob:none --sparse https://github.com/dkaraush/tinyasr.git upstream/dkaraush-tinyasr
 git -C upstream/dkaraush-tinyasr sparse-checkout set src include
 

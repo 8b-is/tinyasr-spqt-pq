@@ -3,6 +3,8 @@ name = "tinyasr-pq-augment"
 version = "0.1.0"
 edition = "2024"
 license = "Apache-2.0"
+repository = "https://github.com/8b-is/tinyasr-spqt-pq"
+homepage = "https://huggingface.co/eightb/tinyasr-spqt-pq"
 description = "Zero-float #![no_std] PQ-VAD, acoustic prosody/QuantTern qt:xx emotion tagger, Phoenix Fracture Auditor, and SPQT base-243 container for TinyASR"
 
 [features]
