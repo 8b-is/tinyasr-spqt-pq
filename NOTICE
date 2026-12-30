@@ -1,0 +1,25 @@
+TinyASR-SPQT-PQ
+Copyright 2026 8b-is (https://8b.is)
+
+This product includes derivative quantized weights and builds upon:
+
+1. TelegramMessenger/TinyASR (dkaraush/tinyasr)
+   https://huggingface.co/TelegramMessenger/TinyASR
+   https://github.com/dkaraush/tinyasr
+   Licensed under the Apache License, Version 2.0.
+   Base float32 checkpoint used: checkpoints/float32/en-es-it-pt/model.safetensors
+   and eou_head.dequantized.safetensors.
+   Upstream models were trained primarily on YODAS v3 (ESPnet, CC BY 3.0).
+
+2. Silero VAD (benchmark comparison baseline & upstream tinyasr runtime dependency)
+   https://github.com/snakers4/silero-vad
+   Licensed under the MIT License.
+
+Modifications and original additions by 8b-is (Apache License 2.0):
+- crates/tinyasr-pq-augment: Pure-Rust, zero-float (#![no_std], #![forbid(unsafe_code)],
+  #![deny(clippy::float_arithmetic)]) PQ-VAD (baye-ear-core), QuantTern (qt:xx) exact p/q
+  prosody/emotion tagger, Phoenix Fracture Auditor, and PQTA01 Base-243 SPQT weight codec.
+- crates/tinyasr-pq-bench: End-to-end Rust verification, PQTA01 loader, VAD comparison,
+  and QuantTern prosody annotation benchmark harness.
+- models/*.pqta.gz: Post-training Hessian-compensated 2P-Phoenix-2 (3.20 bpw) and 1P-SPQT
+  (1.60 bpw) Base-243 ternary weight archives derived from TelegramMessenger/TinyASR.

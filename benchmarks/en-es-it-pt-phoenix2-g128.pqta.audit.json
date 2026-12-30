@@ -1,0 +1,2821 @@
+[
+  {
+    "name": "decoder.conv.weight",
+    "kind": "int8_q24",
+    "numel": 4096,
+    "snr_db": 44.86,
+    "bytes": 6144
+  },
+  {
+    "name": "decoder.embedding.weight",
+    "kind": "int8_q24",
+    "numel": 2113536,
+    "snr_db": 40.72,
+    "bytes": 2130048
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.conv_module1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 73728,
+    "p2m_x10": 160,
+    "snr_db": 11.56,
+    "bytes": 35636
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.conv_module1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 36864,
+    "p2m_x10": 80,
+    "snr_db": 12.06,
+    "bytes": 17818
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.conv_module2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 73728,
+    "p2m_x10": 79,
+    "snr_db": 12.08,
+    "bytes": 35636
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.conv_module2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 36864,
+    "p2m_x10": 83,
+    "snr_db": 12.71,
+    "bytes": 17818
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.feed_forward1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 73728,
+    "p2m_x10": 87,
+    "snr_db": 11.31,
+    "bytes": 35636
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.feed_forward1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 73728,
+    "p2m_x10": 102,
+    "snr_db": 11.8,
+    "bytes": 34100
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.feed_forward2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 98304,
+    "p2m_x10": 78,
+    "snr_db": 11.99,
+    "bytes": 47514
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.feed_forward2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 98304,
+    "p2m_x10": 72,
+    "snr_db": 12.25,
+    "bytes": 45466
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.feed_forward3.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 122880,
+    "p2m_x10": 70,
+    "snr_db": 12.22,
+    "bytes": 59392
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.feed_forward3.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 122880,
+    "p2m_x10": 112,
+    "snr_db": 12.06,
+    "bytes": 56832
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.nonlin_attention.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 82944,
+    "p2m_x10": 484,
+    "snr_db": 10.39,
+    "bytes": 40090
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.nonlin_attention.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 72,
+    "planes": 2,
+    "numel": 27648,
+    "p2m_x10": 260,
+    "snr_db": 9.19,
+    "bytes": 14132
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.self_attn1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 9216,
+    "p2m_x10": 82,
+    "snr_db": 11.33,
+    "bytes": 4456
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.self_attn1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 9216,
+    "p2m_x10": 81,
+    "snr_db": 11.24,
+    "bytes": 5224
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.self_attn2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 9216,
+    "p2m_x10": 56,
+    "snr_db": 11.92,
+    "bytes": 4456
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.self_attn2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 9216,
+    "p2m_x10": 116,
+    "snr_db": 11.91,
+    "bytes": 5224
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.self_attn_weights.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 52224,
+    "p2m_x10": 145,
+    "snr_db": 9.84,
+    "bytes": 25242
+  },
+  {
+    "name": "encoder.encoders.0.layers.0.self_attn_weights.linear_pos.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 768,
+    "p2m_x10": 90,
+    "snr_db": 9.78,
+    "bytes": 436
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.conv_module1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 73728,
+    "p2m_x10": 78,
+    "snr_db": 12.28,
+    "bytes": 35636
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.conv_module1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 36864,
+    "p2m_x10": 65,
+    "snr_db": 12.61,
+    "bytes": 17818
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.conv_module2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 73728,
+    "p2m_x10": 92,
+    "snr_db": 12.11,
+    "bytes": 35636
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.conv_module2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 36864,
+    "p2m_x10": 249,
+    "snr_db": 12.06,
+    "bytes": 17818
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.feed_forward1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 73728,
+    "p2m_x10": 60,
+    "snr_db": 12.22,
+    "bytes": 35636
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.feed_forward1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 73728,
+    "p2m_x10": 70,
+    "snr_db": 12.75,
+    "bytes": 34100
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.feed_forward2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 98304,
+    "p2m_x10": 75,
+    "snr_db": 12.33,
+    "bytes": 47514
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.feed_forward2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 98304,
+    "p2m_x10": 91,
+    "snr_db": 12.69,
+    "bytes": 45466
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.feed_forward3.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 122880,
+    "p2m_x10": 79,
+    "snr_db": 12.28,
+    "bytes": 59392
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.feed_forward3.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 122880,
+    "p2m_x10": 162,
+    "snr_db": 12.74,
+    "bytes": 56832
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.nonlin_attention.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 82944,
+    "p2m_x10": 156,
+    "snr_db": 11.93,
+    "bytes": 40090
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.nonlin_attention.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 72,
+    "planes": 2,
+    "numel": 27648,
+    "p2m_x10": 228,
+    "snr_db": 11.64,
+    "bytes": 14132
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.self_attn1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 9216,
+    "p2m_x10": 59,
+    "snr_db": 12.02,
+    "bytes": 4456
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.self_attn1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 9216,
+    "p2m_x10": 60,
+    "snr_db": 12.28,
+    "bytes": 5224
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.self_attn2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 9216,
+    "p2m_x10": 67,
+    "snr_db": 12.31,
+    "bytes": 4456
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.self_attn2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 9216,
+    "p2m_x10": 80,
+    "snr_db": 12.4,
+    "bytes": 5224
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.self_attn_weights.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 52224,
+    "p2m_x10": 82,
+    "snr_db": 11.91,
+    "bytes": 25242
+  },
+  {
+    "name": "encoder.encoders.0.layers.1.self_attn_weights.linear_pos.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 768,
+    "p2m_x10": 102,
+    "snr_db": 9.25,
+    "bytes": 436
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.conv_module1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 131072,
+    "p2m_x10": 94,
+    "snr_db": 11.49,
+    "bytes": 60622
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.conv_module1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 65536,
+    "p2m_x10": 67,
+    "snr_db": 12.42,
+    "bytes": 30312
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.conv_module2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 131072,
+    "p2m_x10": 84,
+    "snr_db": 11.93,
+    "bytes": 60622
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.conv_module2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 65536,
+    "p2m_x10": 85,
+    "snr_db": 12.3,
+    "bytes": 30312
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.feed_forward1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 89,
+    "snr_db": 12.93,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.feed_forward1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 62,
+    "snr_db": 12.56,
+    "bytes": 71272
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.feed_forward2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 196608,
+    "p2m_x10": 78,
+    "snr_db": 12.04,
+    "bytes": 90932
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.feed_forward2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 196608,
+    "p2m_x10": 79,
+    "snr_db": 12.49,
+    "bytes": 90932
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.feed_forward3.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 245760,
+    "p2m_x10": 66,
+    "snr_db": 12.1,
+    "bytes": 113664
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.feed_forward3.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 120,
+    "planes": 2,
+    "numel": 245760,
+    "p2m_x10": 142,
+    "snr_db": 12.3,
+    "bytes": 114688
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.nonlin_attention.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 90,
+    "snr_db": 10.74,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.nonlin_attention.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 88,
+    "snr_db": 12.26,
+    "bytes": 23758
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.self_attn1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 65,
+    "snr_db": 11.53,
+    "bytes": 5684
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.self_attn1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 64,
+    "snr_db": 12.19,
+    "bytes": 6964
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.self_attn2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 72,
+    "snr_db": 11.97,
+    "bytes": 5684
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.self_attn2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 71,
+    "snr_db": 12.54,
+    "bytes": 6964
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.self_attn_weights.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 69632,
+    "p2m_x10": 109,
+    "snr_db": 12.85,
+    "bytes": 32206
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.0.self_attn_weights.linear_pos.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 768,
+    "p2m_x10": 105,
+    "snr_db": 9.43,
+    "bytes": 436
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.conv_module1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 131072,
+    "p2m_x10": 75,
+    "snr_db": 11.93,
+    "bytes": 60622
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.conv_module1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 65536,
+    "p2m_x10": 93,
+    "snr_db": 12.38,
+    "bytes": 30312
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.conv_module2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 131072,
+    "p2m_x10": 114,
+    "snr_db": 11.7,
+    "bytes": 60622
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.conv_module2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 65536,
+    "p2m_x10": 103,
+    "snr_db": 11.96,
+    "bytes": 30312
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.feed_forward1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 101,
+    "snr_db": 11.68,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.feed_forward1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 81,
+    "snr_db": 12.82,
+    "bytes": 71272
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.feed_forward2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 196608,
+    "p2m_x10": 71,
+    "snr_db": 12.21,
+    "bytes": 90932
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.feed_forward2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 196608,
+    "p2m_x10": 78,
+    "snr_db": 12.81,
+    "bytes": 90932
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.feed_forward3.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 245760,
+    "p2m_x10": 79,
+    "snr_db": 12.01,
+    "bytes": 113664
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.feed_forward3.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 120,
+    "planes": 2,
+    "numel": 245760,
+    "p2m_x10": 181,
+    "snr_db": 11.89,
+    "bytes": 114688
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.nonlin_attention.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 84,
+    "snr_db": 11.79,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.nonlin_attention.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 77,
+    "snr_db": 12.59,
+    "bytes": 23758
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.self_attn1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 55,
+    "snr_db": 12.1,
+    "bytes": 5684
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.self_attn1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 58,
+    "snr_db": 12.39,
+    "bytes": 6964
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.self_attn2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 63,
+    "snr_db": 11.93,
+    "bytes": 5684
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.self_attn2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 107,
+    "snr_db": 12.58,
+    "bytes": 6964
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.self_attn_weights.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 69632,
+    "p2m_x10": 90,
+    "snr_db": 11.28,
+    "bytes": 32206
+  },
+  {
+    "name": "encoder.encoders.1.encoder.layers.1.self_attn_weights.linear_pos.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 768,
+    "p2m_x10": 85,
+    "snr_db": 9.49,
+    "bytes": 436
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.conv_module1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 88,
+    "snr_db": 11.12,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.conv_module1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 76,
+    "snr_db": 12.2,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.conv_module2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 83,
+    "snr_db": 11.43,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.conv_module2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 84,
+    "snr_db": 12.0,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.feed_forward1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 100,
+    "snr_db": 12.54,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.feed_forward1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 79,
+    "snr_db": 12.52,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.feed_forward2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 393216,
+    "p2m_x10": 72,
+    "snr_db": 11.79,
+    "bytes": 181864
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.feed_forward2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 393216,
+    "p2m_x10": 76,
+    "snr_db": 12.37,
+    "bytes": 181864
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.feed_forward3.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 491520,
+    "p2m_x10": 81,
+    "snr_db": 11.63,
+    "bytes": 227328
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.feed_forward3.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 491520,
+    "p2m_x10": 382,
+    "snr_db": 11.6,
+    "bytes": 227328
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.nonlin_attention.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 331776,
+    "p2m_x10": 104,
+    "snr_db": 10.4,
+    "bytes": 153448
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.nonlin_attention.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 110592,
+    "p2m_x10": 102,
+    "snr_db": 12.03,
+    "bytes": 53454
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.self_attn1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 73,
+    "snr_db": 11.34,
+    "bytes": 8526
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.self_attn1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 71,
+    "snr_db": 12.59,
+    "bytes": 10446
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.self_attn2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 84,
+    "snr_db": 11.64,
+    "bytes": 8526
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.self_attn2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 77,
+    "snr_db": 12.43,
+    "bytes": 10446
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.self_attn_weights.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 104448,
+    "p2m_x10": 136,
+    "snr_db": 12.3,
+    "bytes": 48308
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.0.self_attn_weights.linear_pos.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 768,
+    "p2m_x10": 147,
+    "snr_db": 7.65,
+    "bytes": 436
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.conv_module1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 131,
+    "snr_db": 11.79,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.conv_module1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 80,
+    "snr_db": 12.25,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.conv_module2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 96,
+    "snr_db": 11.82,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.conv_module2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 89,
+    "snr_db": 12.09,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.feed_forward1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 69,
+    "snr_db": 11.13,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.feed_forward1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 68,
+    "snr_db": 12.62,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.feed_forward2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 393216,
+    "p2m_x10": 70,
+    "snr_db": 12.06,
+    "bytes": 181864
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.feed_forward2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 393216,
+    "p2m_x10": 77,
+    "snr_db": 12.46,
+    "bytes": 181864
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.feed_forward3.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 491520,
+    "p2m_x10": 81,
+    "snr_db": 11.91,
+    "bytes": 227328
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.feed_forward3.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 491520,
+    "p2m_x10": 344,
+    "snr_db": 11.57,
+    "bytes": 227328
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.nonlin_attention.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 331776,
+    "p2m_x10": 87,
+    "snr_db": 11.59,
+    "bytes": 153448
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.nonlin_attention.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 110592,
+    "p2m_x10": 99,
+    "snr_db": 13.33,
+    "bytes": 53454
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.self_attn1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 71,
+    "snr_db": 12.01,
+    "bytes": 8526
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.self_attn1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 72,
+    "snr_db": 13.04,
+    "bytes": 10446
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.self_attn2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 66,
+    "snr_db": 12.21,
+    "bytes": 8526
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.self_attn2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 65,
+    "snr_db": 12.94,
+    "bytes": 10446
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.self_attn_weights.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 104448,
+    "p2m_x10": 85,
+    "snr_db": 10.62,
+    "bytes": 48308
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.1.self_attn_weights.linear_pos.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 768,
+    "p2m_x10": 79,
+    "snr_db": 8.74,
+    "bytes": 436
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.conv_module1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 82,
+    "snr_db": 11.84,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.conv_module1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 93,
+    "snr_db": 11.93,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.conv_module2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 93,
+    "snr_db": 11.77,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.conv_module2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 187,
+    "snr_db": 11.91,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.feed_forward1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 79,
+    "snr_db": 11.51,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.feed_forward1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 69,
+    "snr_db": 12.64,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.feed_forward2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 393216,
+    "p2m_x10": 75,
+    "snr_db": 12.08,
+    "bytes": 181864
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.feed_forward2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 393216,
+    "p2m_x10": 90,
+    "snr_db": 12.3,
+    "bytes": 181864
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.feed_forward3.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 491520,
+    "p2m_x10": 72,
+    "snr_db": 11.8,
+    "bytes": 227328
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.feed_forward3.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 491520,
+    "p2m_x10": 268,
+    "snr_db": 11.6,
+    "bytes": 227328
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.nonlin_attention.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 331776,
+    "p2m_x10": 96,
+    "snr_db": 11.64,
+    "bytes": 153448
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.nonlin_attention.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 110592,
+    "p2m_x10": 88,
+    "snr_db": 13.21,
+    "bytes": 53454
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.self_attn1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 72,
+    "snr_db": 12.05,
+    "bytes": 8526
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.self_attn1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 95,
+    "snr_db": 12.23,
+    "bytes": 10446
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.self_attn2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 107,
+    "snr_db": 9.79,
+    "bytes": 8526
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.self_attn2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 88,
+    "snr_db": 12.32,
+    "bytes": 10446
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.self_attn_weights.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 104448,
+    "p2m_x10": 110,
+    "snr_db": 10.72,
+    "bytes": 48308
+  },
+  {
+    "name": "encoder.encoders.2.encoder.layers.2.self_attn_weights.linear_pos.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 768,
+    "p2m_x10": 112,
+    "snr_db": 8.72,
+    "bytes": 436
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.conv_module1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 524288,
+    "p2m_x10": 73,
+    "snr_db": 11.29,
+    "bytes": 242484
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.conv_module1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 262144,
+    "p2m_x10": 61,
+    "snr_db": 11.96,
+    "bytes": 121242
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.conv_module2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 524288,
+    "p2m_x10": 75,
+    "snr_db": 11.73,
+    "bytes": 242484
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.conv_module2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 262144,
+    "p2m_x10": 71,
+    "snr_db": 11.7,
+    "bytes": 121242
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.feed_forward1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 589824,
+    "p2m_x10": 85,
+    "snr_db": 13.12,
+    "bytes": 272794
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.feed_forward1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 589824,
+    "p2m_x10": 92,
+    "snr_db": 11.94,
+    "bytes": 272794
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.feed_forward2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 786432,
+    "p2m_x10": 65,
+    "snr_db": 11.69,
+    "bytes": 363726
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.feed_forward2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 786432,
+    "p2m_x10": 83,
+    "snr_db": 11.75,
+    "bytes": 363726
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.feed_forward3.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 983040,
+    "p2m_x10": 67,
+    "snr_db": 12.06,
+    "bytes": 454656
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.feed_forward3.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 983040,
+    "p2m_x10": 100,
+    "snr_db": 11.17,
+    "bytes": 454656
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.nonlin_attention.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 589824,
+    "p2m_x10": 90,
+    "snr_db": 10.67,
+    "bytes": 272794
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.nonlin_attention.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 196608,
+    "p2m_x10": 59,
+    "snr_db": 12.89,
+    "bytes": 90932
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.self_attn1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 68,
+    "snr_db": 10.62,
+    "bytes": 22734
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.self_attn1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 60,
+    "snr_db": 12.67,
+    "bytes": 23758
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.self_attn2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 74,
+    "snr_db": 11.62,
+    "bytes": 22734
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.self_attn2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 63,
+    "snr_db": 12.71,
+    "bytes": 23758
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.self_attn_weights.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 278528,
+    "p2m_x10": 89,
+    "snr_db": 12.98,
+    "bytes": 128820
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.0.self_attn_weights.linear_pos.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 1536,
+    "p2m_x10": 72,
+    "snr_db": 8.51,
+    "bytes": 872
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.conv_module1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 524288,
+    "p2m_x10": 76,
+    "snr_db": 12.1,
+    "bytes": 242484
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.conv_module1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 262144,
+    "p2m_x10": 72,
+    "snr_db": 11.84,
+    "bytes": 121242
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.conv_module2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 524288,
+    "p2m_x10": 93,
+    "snr_db": 12.2,
+    "bytes": 242484
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.conv_module2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 262144,
+    "p2m_x10": 87,
+    "snr_db": 11.66,
+    "bytes": 121242
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.feed_forward1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 589824,
+    "p2m_x10": 68,
+    "snr_db": 11.2,
+    "bytes": 272794
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.feed_forward1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 589824,
+    "p2m_x10": 69,
+    "snr_db": 12.1,
+    "bytes": 272794
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.feed_forward2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 786432,
+    "p2m_x10": 60,
+    "snr_db": 12.31,
+    "bytes": 363726
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.feed_forward2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 786432,
+    "p2m_x10": 66,
+    "snr_db": 11.68,
+    "bytes": 363726
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.feed_forward3.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 983040,
+    "p2m_x10": 73,
+    "snr_db": 12.34,
+    "bytes": 454656
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.feed_forward3.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 983040,
+    "p2m_x10": 475,
+    "snr_db": 11.08,
+    "bytes": 454656
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.nonlin_attention.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 589824,
+    "p2m_x10": 63,
+    "snr_db": 11.78,
+    "bytes": 272794
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.nonlin_attention.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 196608,
+    "p2m_x10": 61,
+    "snr_db": 13.0,
+    "bytes": 90932
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.self_attn1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 72,
+    "snr_db": 11.88,
+    "bytes": 22734
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.self_attn1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 70,
+    "snr_db": 12.65,
+    "bytes": 23758
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.self_attn2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 65,
+    "snr_db": 12.1,
+    "bytes": 22734
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.self_attn2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 85,
+    "snr_db": 12.53,
+    "bytes": 23758
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.self_attn_weights.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 278528,
+    "p2m_x10": 71,
+    "snr_db": 11.25,
+    "bytes": 128820
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.1.self_attn_weights.linear_pos.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 1536,
+    "p2m_x10": 86,
+    "snr_db": 8.71,
+    "bytes": 872
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.conv_module1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 524288,
+    "p2m_x10": 75,
+    "snr_db": 12.09,
+    "bytes": 242484
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.conv_module1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 262144,
+    "p2m_x10": 62,
+    "snr_db": 11.66,
+    "bytes": 121242
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.conv_module2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 524288,
+    "p2m_x10": 98,
+    "snr_db": 12.26,
+    "bytes": 242484
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.conv_module2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 262144,
+    "p2m_x10": 69,
+    "snr_db": 11.65,
+    "bytes": 121242
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.feed_forward1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 589824,
+    "p2m_x10": 79,
+    "snr_db": 11.69,
+    "bytes": 272794
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.feed_forward1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 589824,
+    "p2m_x10": 65,
+    "snr_db": 11.75,
+    "bytes": 272794
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.feed_forward2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 786432,
+    "p2m_x10": 68,
+    "snr_db": 12.37,
+    "bytes": 363726
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.feed_forward2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 786432,
+    "p2m_x10": 79,
+    "snr_db": 11.28,
+    "bytes": 363726
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.feed_forward3.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 983040,
+    "p2m_x10": 61,
+    "snr_db": 12.45,
+    "bytes": 454656
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.feed_forward3.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 983040,
+    "p2m_x10": 404,
+    "snr_db": 10.68,
+    "bytes": 454656
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.nonlin_attention.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 589824,
+    "p2m_x10": 65,
+    "snr_db": 11.87,
+    "bytes": 272794
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.nonlin_attention.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 196608,
+    "p2m_x10": 61,
+    "snr_db": 12.66,
+    "bytes": 90932
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.self_attn1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 78,
+    "snr_db": 11.64,
+    "bytes": 22734
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.self_attn1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 62,
+    "snr_db": 12.57,
+    "bytes": 23758
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.self_attn2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 65,
+    "snr_db": 12.32,
+    "bytes": 22734
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.self_attn2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 67,
+    "snr_db": 12.42,
+    "bytes": 23758
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.self_attn_weights.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 278528,
+    "p2m_x10": 70,
+    "snr_db": 11.62,
+    "bytes": 128820
+  },
+  {
+    "name": "encoder.encoders.3.encoder.layers.2.self_attn_weights.linear_pos.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 1536,
+    "p2m_x10": 76,
+    "snr_db": 8.25,
+    "bytes": 872
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.conv_module1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 104,
+    "snr_db": 11.59,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.conv_module1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 86,
+    "snr_db": 11.72,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.conv_module2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 94,
+    "snr_db": 11.86,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.conv_module2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 87,
+    "snr_db": 11.34,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.feed_forward1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 76,
+    "snr_db": 10.85,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.feed_forward1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 73,
+    "snr_db": 12.21,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.feed_forward2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 393216,
+    "p2m_x10": 78,
+    "snr_db": 11.92,
+    "bytes": 181864
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.feed_forward2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 393216,
+    "p2m_x10": 77,
+    "snr_db": 12.09,
+    "bytes": 181864
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.feed_forward3.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 491520,
+    "p2m_x10": 71,
+    "snr_db": 11.9,
+    "bytes": 227328
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.feed_forward3.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 491520,
+    "p2m_x10": 151,
+    "snr_db": 11.42,
+    "bytes": 227328
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.nonlin_attention.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 331776,
+    "p2m_x10": 148,
+    "snr_db": 11.22,
+    "bytes": 153448
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.nonlin_attention.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 110592,
+    "p2m_x10": 74,
+    "snr_db": 12.76,
+    "bytes": 53454
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.self_attn1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 72,
+    "snr_db": 11.43,
+    "bytes": 8526
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.self_attn1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 71,
+    "snr_db": 12.61,
+    "bytes": 10446
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.self_attn2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 66,
+    "snr_db": 12.09,
+    "bytes": 8526
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.self_attn2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 85,
+    "snr_db": 12.72,
+    "bytes": 10446
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.self_attn_weights.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 104448,
+    "p2m_x10": 85,
+    "snr_db": 9.91,
+    "bytes": 48308
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.0.self_attn_weights.linear_pos.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 768,
+    "p2m_x10": 94,
+    "snr_db": 7.56,
+    "bytes": 436
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.conv_module1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 75,
+    "snr_db": 12.07,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.conv_module1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 75,
+    "snr_db": 12.11,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.conv_module2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 94,
+    "snr_db": 12.09,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.conv_module2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 94,
+    "snr_db": 11.83,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.feed_forward1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 69,
+    "snr_db": 11.54,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.feed_forward1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 87,
+    "snr_db": 12.29,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.feed_forward2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 393216,
+    "p2m_x10": 62,
+    "snr_db": 12.3,
+    "bytes": 181864
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.feed_forward2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 393216,
+    "p2m_x10": 67,
+    "snr_db": 12.13,
+    "bytes": 181864
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.feed_forward3.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 491520,
+    "p2m_x10": 85,
+    "snr_db": 12.24,
+    "bytes": 227328
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.feed_forward3.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 491520,
+    "p2m_x10": 294,
+    "snr_db": 11.17,
+    "bytes": 227328
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.nonlin_attention.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 331776,
+    "p2m_x10": 63,
+    "snr_db": 11.89,
+    "bytes": 153448
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.nonlin_attention.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 110592,
+    "p2m_x10": 59,
+    "snr_db": 12.9,
+    "bytes": 53454
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.self_attn1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 102,
+    "snr_db": 11.65,
+    "bytes": 8526
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.self_attn1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 112,
+    "snr_db": 12.98,
+    "bytes": 10446
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.self_attn2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 135,
+    "snr_db": 10.38,
+    "bytes": 8526
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.self_attn2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 76,
+    "snr_db": 12.64,
+    "bytes": 10446
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.self_attn_weights.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 104448,
+    "p2m_x10": 67,
+    "snr_db": 11.21,
+    "bytes": 48308
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.1.self_attn_weights.linear_pos.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 768,
+    "p2m_x10": 101,
+    "snr_db": 9.43,
+    "bytes": 436
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.conv_module1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 88,
+    "snr_db": 12.04,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.conv_module1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 71,
+    "snr_db": 12.08,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.conv_module2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 81,
+    "snr_db": 12.17,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.conv_module2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 140,
+    "snr_db": 11.6,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.feed_forward1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 66,
+    "snr_db": 11.85,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.feed_forward1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 294912,
+    "p2m_x10": 88,
+    "snr_db": 12.26,
+    "bytes": 136398
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.feed_forward2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 393216,
+    "p2m_x10": 56,
+    "snr_db": 12.29,
+    "bytes": 181864
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.feed_forward2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 393216,
+    "p2m_x10": 62,
+    "snr_db": 12.02,
+    "bytes": 181864
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.feed_forward3.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 491520,
+    "p2m_x10": 75,
+    "snr_db": 12.27,
+    "bytes": 227328
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.feed_forward3.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 491520,
+    "p2m_x10": 264,
+    "snr_db": 10.8,
+    "bytes": 227328
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.nonlin_attention.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 331776,
+    "p2m_x10": 88,
+    "snr_db": 11.91,
+    "bytes": 153448
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.nonlin_attention.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 110592,
+    "p2m_x10": 74,
+    "snr_db": 12.71,
+    "bytes": 53454
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.self_attn1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 87,
+    "snr_db": 11.78,
+    "bytes": 8526
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.self_attn1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 79,
+    "snr_db": 12.43,
+    "bytes": 10446
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.self_attn2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 109,
+    "snr_db": 12.04,
+    "bytes": 8526
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.self_attn2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 18432,
+    "p2m_x10": 85,
+    "snr_db": 12.67,
+    "bytes": 10446
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.self_attn_weights.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 104448,
+    "p2m_x10": 83,
+    "snr_db": 11.43,
+    "bytes": 48308
+  },
+  {
+    "name": "encoder.encoders.4.encoder.layers.2.self_attn_weights.linear_pos.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 768,
+    "p2m_x10": 90,
+    "snr_db": 7.71,
+    "bytes": 436
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.conv_module1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 131072,
+    "p2m_x10": 89,
+    "snr_db": 11.82,
+    "bytes": 60622
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.conv_module1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 65536,
+    "p2m_x10": 80,
+    "snr_db": 11.57,
+    "bytes": 30312
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.conv_module2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 131072,
+    "p2m_x10": 100,
+    "snr_db": 12.01,
+    "bytes": 60622
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.conv_module2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 65536,
+    "p2m_x10": 96,
+    "snr_db": 11.84,
+    "bytes": 30312
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.feed_forward1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 73,
+    "snr_db": 12.03,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.feed_forward1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 84,
+    "snr_db": 12.1,
+    "bytes": 71272
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.feed_forward2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 196608,
+    "p2m_x10": 65,
+    "snr_db": 12.23,
+    "bytes": 90932
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.feed_forward2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 196608,
+    "p2m_x10": 80,
+    "snr_db": 12.03,
+    "bytes": 90932
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.feed_forward3.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 245760,
+    "p2m_x10": 80,
+    "snr_db": 12.19,
+    "bytes": 113664
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.feed_forward3.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 120,
+    "planes": 2,
+    "numel": 245760,
+    "p2m_x10": 207,
+    "snr_db": 11.49,
+    "bytes": 114688
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.nonlin_attention.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 145,
+    "snr_db": 12.06,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.nonlin_attention.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 54,
+    "snr_db": 12.88,
+    "bytes": 23758
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.self_attn1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 114,
+    "snr_db": 10.36,
+    "bytes": 5684
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.self_attn1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 65,
+    "snr_db": 12.92,
+    "bytes": 6964
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.self_attn2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 171,
+    "snr_db": 8.71,
+    "bytes": 5684
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.self_attn2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 89,
+    "snr_db": 12.76,
+    "bytes": 6964
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.self_attn_weights.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 69632,
+    "p2m_x10": 82,
+    "snr_db": 11.67,
+    "bytes": 32206
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.0.self_attn_weights.linear_pos.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 768,
+    "p2m_x10": 102,
+    "snr_db": 10.12,
+    "bytes": 436
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.conv_module1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 131072,
+    "p2m_x10": 78,
+    "snr_db": 11.6,
+    "bytes": 60622
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.conv_module1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 65536,
+    "p2m_x10": 79,
+    "snr_db": 11.84,
+    "bytes": 30312
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.conv_module2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 131072,
+    "p2m_x10": 66,
+    "snr_db": 12.01,
+    "bytes": 60622
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.conv_module2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 65536,
+    "p2m_x10": 85,
+    "snr_db": 11.45,
+    "bytes": 30312
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.feed_forward1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 83,
+    "snr_db": 12.1,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.feed_forward1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 147,
+    "snr_db": 12.16,
+    "bytes": 71272
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.feed_forward2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 196608,
+    "p2m_x10": 71,
+    "snr_db": 12.0,
+    "bytes": 90932
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.feed_forward2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 196608,
+    "p2m_x10": 85,
+    "snr_db": 11.99,
+    "bytes": 90932
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.feed_forward3.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 245760,
+    "p2m_x10": 88,
+    "snr_db": 12.17,
+    "bytes": 113664
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.feed_forward3.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 120,
+    "planes": 2,
+    "numel": 245760,
+    "p2m_x10": 198,
+    "snr_db": 10.77,
+    "bytes": 114688
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.nonlin_attention.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 147456,
+    "p2m_x10": 120,
+    "snr_db": 11.96,
+    "bytes": 68200
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.nonlin_attention.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 96,
+    "planes": 2,
+    "numel": 49152,
+    "p2m_x10": 66,
+    "snr_db": 11.67,
+    "bytes": 23758
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.self_attn1.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 70,
+    "snr_db": 11.34,
+    "bytes": 5684
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.self_attn1.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 68,
+    "snr_db": 12.59,
+    "bytes": 6964
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.self_attn2.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 84,
+    "snr_db": 10.41,
+    "bytes": 5684
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.self_attn2.out_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 12288,
+    "p2m_x10": 71,
+    "snr_db": 12.61,
+    "bytes": 6964
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.self_attn_weights.in_proj.weight",
+    "kind": "gptq_2p",
+    "gs": 128,
+    "planes": 2,
+    "numel": 69632,
+    "p2m_x10": 84,
+    "snr_db": 11.75,
+    "bytes": 32206
+  },
+  {
+    "name": "encoder.encoders.5.encoder.layers.1.self_attn_weights.linear_pos.weight",
+    "kind": "gptq_2p",
+    "gs": 48,
+    "planes": 2,
+    "numel": 768,
+    "p2m_x10": 78,
+    "snr_db": 9.73,
+    "bytes": 436
+  },
+  {
+    "name": "encoder_embed.conv.0.weight",
+    "kind": "int8_q24",
+    "numel": 72,
+    "snr_db": 44.68,
+    "bytes": 104
+  },
+  {
+    "name": "encoder_embed.conv.4.weight",
+    "kind": "int8_q24",
+    "numel": 2304,
+    "snr_db": 39.54,
+    "bytes": 2432
+  },
+  {
+    "name": "encoder_embed.conv.7.weight",
+    "kind": "int8_q24",
+    "numel": 36864,
+    "snr_db": 38.68,
+    "bytes": 37376
+  },
+  {
+    "name": "encoder_embed.convnext.depthwise_conv.weight",
+    "kind": "int8_q24",
+    "numel": 6272,
+    "snr_db": 37.58,
+    "bytes": 6784
+  },
+  {
+    "name": "encoder_embed.convnext.pointwise_conv1.weight",
+    "kind": "int8_q24",
+    "numel": 49152,
+    "snr_db": 40.5,
+    "bytes": 50688
+  },
+  {
+    "name": "encoder_embed.convnext.pointwise_conv2.weight",
+    "kind": "int8_q24",
+    "numel": 49152,
+    "snr_db": 40.45,
+    "bytes": 49664
+  },
+  {
+    "name": "encoder_embed.out.weight",
+    "kind": "int8_q24",
+    "numel": 466944,
+    "snr_db": 38.52,
+    "bytes": 467712
+  },
+  {
+    "name": "joiner.decoder_proj.weight",
+    "kind": "int8_q24",
+    "numel": 262144,
+    "snr_db": 36.83,
+    "bytes": 264192
+  },
+  {
+    "name": "joiner.encoder_proj.weight",
+    "kind": "int8_q24",
+    "numel": 262144,
+    "snr_db": 41.32,
+    "bytes": 264192
+  },
+  {
+    "name": "joiner.output_linear.weight",
+    "kind": "int8_q24",
+    "numel": 2113536,
+    "snr_db": 42.19,
+    "bytes": 2130048
+  },
+  {
+    "name": "eou_head.att.weight",
+    "kind": "int8_q24",
+    "numel": 192,
+    "snr_db": 43.58,
+    "bytes": 196
+  },
+  {
+    "name": "eou_head.d.0.weight",
+    "kind": "int8_q24",
+    "numel": 49152,
+    "snr_db": 43.41,
+    "bytes": 49536
+  },
+  {
+    "name": "eou_head.e.0.weight",
+    "kind": "int8_q24",
+    "numel": 98304,
+    "snr_db": 41.56,
+    "bytes": 99072
+  },
+  {
+    "name": "eou_head.out.0.weight",
+    "kind": "int8_q24",
+    "numel": 92160,
+    "snr_db": 40.92,
+    "bytes": 92928
+  },
+  {
+    "name": "eou_head.out.2.weight",
+    "kind": "int8_q24",
+    "numel": 192,
+    "snr_db": 45.53,
+    "bytes": 196
+  }
+]

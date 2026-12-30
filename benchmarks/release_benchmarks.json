@@ -1,0 +1,456 @@
+{
+  "fp32_baseline": {
+    "runtime_tensor_bytes": 247776864,
+    "checkpoint_safetensors_bytes": 263823856,
+    "librispeech_en": {
+      "wer_pct": 8.173913043478262,
+      "cer_pct": 3.156039730855495,
+      "err_words": 94,
+      "total_words": 1150,
+      "rtf": 0.023537330963443404,
+      "decode_s": 11.322279999999997,
+      "audio_s": 481.035
+    },
+    "minds14_multi": {
+      "es": {
+        "wer_pct": 13.6,
+        "cer_pct": 8.11,
+        "err_words": 48,
+        "total_words": 353,
+        "rtf": 0.02065,
+        "audio_s": 184.448
+      },
+      "it": {
+        "wer_pct": 9.25,
+        "cer_pct": 4.22,
+        "err_words": 36,
+        "total_words": 389,
+        "rtf": 0.01736,
+        "audio_s": 265.42
+      },
+      "pt": {
+        "wer_pct": 13.65,
+        "cer_pct": 8.66,
+        "err_words": 43,
+        "total_words": 315,
+        "rtf": 0.01615,
+        "audio_s": 180.422
+      }
+    }
+  },
+  "int4_upstream": {
+    "gz_bytes": 32201841,
+    "raw_bytes": 36923569,
+    "librispeech_en": {
+      "wer_pct": 8.782608695652174,
+      "cer_pct": 3.8769625120153797,
+      "err_words": 101,
+      "total_words": 1150,
+      "rtf": 0.015045391707464117,
+      "decode_s": 7.237360000000002,
+      "audio_s": 481.035
+    },
+    "minds14_multi": {
+      "es": {
+        "wer_pct": 13.88,
+        "cer_pct": 8.16,
+        "err_words": 49,
+        "total_words": 353,
+        "rtf": 0.01095,
+        "audio_s": 184.448
+      },
+      "it": {
+        "wer_pct": 11.05,
+        "cer_pct": 4.78,
+        "err_words": 43,
+        "total_words": 389,
+        "rtf": 0.00931,
+        "audio_s": 265.42
+      },
+      "pt": {
+        "wer_pct": 14.92,
+        "cer_pct": 7.96,
+        "err_words": 47,
+        "total_words": 315,
+        "rtf": 0.00927,
+        "audio_s": 180.422
+      }
+    },
+    "pebble_cos": 0.97318,
+    "pebble_snr_db": 12.75,
+    "ls10_cos": 0.97928,
+    "ls10_snr_db": 13.86
+  },
+  "en-es-it-pt-fracture-hybrid.pqta": {
+    "raw_bytes": 30235368,
+    "gz_bytes": 27664097,
+    "raw_sha256": "2c4c282ee6d1b143a8377bcf96ed1bac4de120f023dbbeb27d6fde51cab9f19f",
+    "gz_sha256": "64cbe2f0aa1eb38df0ddb15de7f44adf4c5f6dc19d0056b03e844740b8039264",
+    "compression_vs_runtime_f32_raw_x": 8.19,
+    "compression_vs_runtime_f32_gz_x": 8.96,
+    "compression_vs_ckpt_f32_gz_x": 9.54,
+    "size_vs_int4_raw_pct": 81.89,
+    "size_vs_int4_gz_pct": 85.91,
+    "rust_pqta_verify": {
+      "file": "models/en-es-it-pt-fracture-hybrid.pqta",
+      "bytes": 30235368,
+      "mode": 3,
+      "tensors": 797,
+      "spqt_tensors": 270,
+      "p1": 90,
+      "p2": 180,
+      "elems": 61944216,
+      "crc_verify_parse_ms": 47.77,
+      "zero_float_dequant_ms": 218.42
+    },
+    "librispeech_en": {
+      "wer_pct": 16.869565217391305,
+      "cer_pct": 9.724447292534444,
+      "err_words": 194,
+      "total_words": 1150,
+      "rtf": 0.023445258661012193,
+      "decode_s": 11.27799,
+      "audio_s": 481.035
+    },
+    "minds14_multi": {
+      "es": {
+        "wer_pct": 18.7,
+        "cer_pct": 10.17,
+        "err_words": 66,
+        "total_words": 353,
+        "rtf": 0.01915,
+        "audio_s": 184.448
+      },
+      "it": {
+        "wer_pct": 11.57,
+        "cer_pct": 5.2,
+        "err_words": 45,
+        "total_words": 389,
+        "rtf": 0.01647,
+        "audio_s": 265.42
+      },
+      "pt": {
+        "wer_pct": 30.16,
+        "cer_pct": 23.94,
+        "err_words": 95,
+        "total_words": 315,
+        "rtf": 0.01636,
+        "audio_s": 180.422
+      }
+    },
+    "pebble_cos": 0.67631,
+    "pebble_snr_db": 2.38,
+    "ls10_cos": 0.75215,
+    "ls10_snr_db": 3.54
+  },
+  "en-es-it-pt-fracture-hybrid-g32.pqta": {
+    "raw_bytes": 32866280,
+    "gz_bytes": 29818638,
+    "raw_sha256": "75c0351b46d9dbd9bc934c465d4dd98f3ca9d070fd6414d2a71083ac94e6f33b",
+    "gz_sha256": "99d259f473beed624057cd516cd53c481a7f93785d1487a4070262c49301c9d8",
+    "compression_vs_runtime_f32_raw_x": 7.54,
+    "compression_vs_runtime_f32_gz_x": 8.31,
+    "compression_vs_ckpt_f32_gz_x": 8.85,
+    "size_vs_int4_raw_pct": 89.01,
+    "size_vs_int4_gz_pct": 92.6,
+    "rust_pqta_verify": {
+      "file": "models/en-es-it-pt-fracture-hybrid-g32.pqta",
+      "bytes": 32866280,
+      "mode": 3,
+      "tensors": 797,
+      "spqt_tensors": 270,
+      "p1": 90,
+      "p2": 180,
+      "elems": 61944216,
+      "crc_verify_parse_ms": 52.66,
+      "zero_float_dequant_ms": 208.07
+    },
+    "librispeech_en": {
+      "wer_pct": 15.565217391304348,
+      "cer_pct": 8.763216917654598,
+      "err_words": 179,
+      "total_words": 1150,
+      "rtf": 0.022256592555635238,
+      "decode_s": 10.706199999999997,
+      "audio_s": 481.035
+    },
+    "minds14_multi": {
+      "es": {
+        "wer_pct": 17.0,
+        "cer_pct": 8.49,
+        "err_words": 60,
+        "total_words": 353,
+        "rtf": 0.0193,
+        "audio_s": 184.448
+      },
+      "it": {
+        "wer_pct": 11.57,
+        "cer_pct": 5.8,
+        "err_words": 45,
+        "total_words": 389,
+        "rtf": 0.0166,
+        "audio_s": 265.42
+      },
+      "pt": {
+        "wer_pct": 28.57,
+        "cer_pct": 20.34,
+        "err_words": 90,
+        "total_words": 315,
+        "rtf": 0.01654,
+        "audio_s": 180.422
+      }
+    },
+    "pebble_cos": 0.73998,
+    "pebble_snr_db": 3.24,
+    "ls10_cos": 0.76385,
+    "ls10_snr_db": 3.73
+  },
+  "en-es-it-pt-phoenix2-g64.pqta": {
+    "raw_bytes": 39215472,
+    "gz_bytes": 36155304,
+    "raw_sha256": "80c80718d2f0d6a978a0ba28cc2d9da37f304604b9488af5a08356ff4f2191db",
+    "gz_sha256": "9afe76cde3ae81c7bcf7b44c1ec22ae71feb91a141bf54821472a6fffcac9ca4",
+    "compression_vs_runtime_f32_raw_x": 6.32,
+    "compression_vs_runtime_f32_gz_x": 6.85,
+    "compression_vs_ckpt_f32_gz_x": 7.3,
+    "size_vs_int4_raw_pct": 106.21,
+    "size_vs_int4_gz_pct": 112.28,
+    "rust_pqta_verify": {
+      "file": "models/en-es-it-pt-phoenix2-g64.pqta",
+      "bytes": 39215472,
+      "mode": 2,
+      "tensors": 797,
+      "spqt_tensors": 270,
+      "p1": 0,
+      "p2": 270,
+      "elems": 61944216,
+      "crc_verify_parse_ms": 63.33,
+      "zero_float_dequant_ms": 192.89
+    },
+    "librispeech_en": {
+      "wer_pct": 10.956521739130435,
+      "cer_pct": 5.302787568087152,
+      "err_words": 126,
+      "total_words": 1150,
+      "rtf": 0.02289012234037024,
+      "decode_s": 11.01095,
+      "audio_s": 481.035
+    },
+    "minds14_multi": {
+      "es": {
+        "wer_pct": 14.16,
+        "cer_pct": 8.21,
+        "err_words": 50,
+        "total_words": 353,
+        "rtf": 0.0192,
+        "audio_s": 184.448
+      },
+      "it": {
+        "wer_pct": 10.03,
+        "cer_pct": 4.91,
+        "err_words": 39,
+        "total_words": 389,
+        "rtf": 0.01658,
+        "audio_s": 265.42
+      },
+      "pt": {
+        "wer_pct": 18.1,
+        "cer_pct": 11.85,
+        "err_words": 57,
+        "total_words": 315,
+        "rtf": 0.01623,
+        "audio_s": 180.422
+      }
+    },
+    "pebble_cos": 0.81537,
+    "pebble_snr_db": 4.65,
+    "ls10_cos": 0.90028,
+    "ls10_snr_db": 7.28
+  },
+  "en-es-it-pt-spqt1-ff-int8.pqta": {
+    "raw_bytes": 40523170,
+    "gz_bytes": 36740645,
+    "raw_sha256": "34419d275c094761afcc466c278c8e831277f9531142ba9746eba60d38b4f0ee",
+    "gz_sha256": "640b383d06ac918be2a22b72b41108a1b410d827cf079e72f6f10033e17bdbe4",
+    "compression_vs_runtime_f32_raw_x": 6.11,
+    "compression_vs_runtime_f32_gz_x": 6.74,
+    "compression_vs_ckpt_f32_gz_x": 7.18,
+    "size_vs_int4_raw_pct": 109.75,
+    "size_vs_int4_gz_pct": 114.09,
+    "rust_pqta_verify": {
+      "file": "models/en-es-it-pt-spqt1-ff-int8.pqta",
+      "bytes": 40523170,
+      "mode": 3,
+      "tensors": 797,
+      "spqt_tensors": 90,
+      "p1": 90,
+      "p2": 0,
+      "elems": 61944216,
+      "crc_verify_parse_ms": 63.25,
+      "zero_float_dequant_ms": 126.18
+    },
+    "librispeech_en": {
+      "wer_pct": 10.0,
+      "cer_pct": 4.485741749439282,
+      "err_words": 115,
+      "total_words": 1150,
+      "rtf": 0.02412512603033043,
+      "decode_s": 11.60503,
+      "audio_s": 481.035
+    },
+    "minds14_multi": {
+      "es": {
+        "wer_pct": 15.58,
+        "cer_pct": 9.17,
+        "err_words": 55,
+        "total_words": 353,
+        "rtf": 0.01861,
+        "audio_s": 184.448
+      },
+      "it": {
+        "wer_pct": 12.6,
+        "cer_pct": 6.06,
+        "err_words": 49,
+        "total_words": 389,
+        "rtf": 0.01639,
+        "audio_s": 265.42
+      },
+      "pt": {
+        "wer_pct": 22.54,
+        "cer_pct": 14.0,
+        "err_words": 71,
+        "total_words": 315,
+        "rtf": 0.01652,
+        "audio_s": 180.422
+      }
+    },
+    "pebble_cos": 0.79344,
+    "pebble_snr_db": 4.07,
+    "ls10_cos": 0.83564,
+    "ls10_snr_db": 5.07
+  },
+  "en-es-it-pt-spqt1-enc.pqta": {
+    "raw_bytes": 24634885,
+    "gz_bytes": 22230652,
+    "raw_sha256": "7fe4c7b97576c2f18beed040a557880e8d8f825d8bc205ebcc2be1fee875fcbb",
+    "gz_sha256": "be0d59f5781455a8831160abf25f0ff7ecbb74fb0a9d1cdf43d25f81c6ff3a6e",
+    "compression_vs_runtime_f32_raw_x": 10.06,
+    "compression_vs_runtime_f32_gz_x": 11.15,
+    "compression_vs_ckpt_f32_gz_x": 11.87,
+    "size_vs_int4_raw_pct": 66.72,
+    "size_vs_int4_gz_pct": 69.04,
+    "rust_pqta_verify": {
+      "file": "models/en-es-it-pt-spqt1-enc.pqta",
+      "bytes": 24634885,
+      "mode": 1,
+      "tensors": 797,
+      "spqt_tensors": 270,
+      "p1": 270,
+      "p2": 0,
+      "elems": 61944216,
+      "crc_verify_parse_ms": 41.58,
+      "zero_float_dequant_ms": 208.61
+    },
+    "librispeech_en": {
+      "wer_pct": 97.91304347826087,
+      "cer_pct": 98.18968279397629,
+      "err_words": 1126,
+      "total_words": 1150,
+      "rtf": 0.024028002120427827,
+      "decode_s": 11.55831,
+      "audio_s": 481.035
+    },
+    "minds14_multi": {
+      "es": {
+        "wer_pct": 67.99,
+        "cer_pct": 61.85,
+        "err_words": 240,
+        "total_words": 353,
+        "rtf": 0.01897,
+        "audio_s": 184.448
+      },
+      "it": {
+        "wer_pct": 70.18,
+        "cer_pct": 67.06,
+        "err_words": 273,
+        "total_words": 389,
+        "rtf": 0.01473,
+        "audio_s": 265.42
+      },
+      "pt": {
+        "wer_pct": 84.13,
+        "cer_pct": 83.79,
+        "err_words": 265,
+        "total_words": 315,
+        "rtf": 0.01654,
+        "audio_s": 180.422
+      }
+    },
+    "pebble_cos": 0.4863,
+    "pebble_snr_db": 0.76,
+    "ls10_cos": 0.35943,
+    "ls10_snr_db": 0.2
+  },
+  "en-es-it-pt-phoenix2-g128.pqta": {
+    "raw_bytes": 35084664,
+    "gz_bytes": 33266573,
+    "raw_sha256": "54a01789d422c9927507fc1de340fa33595573f5b72ad4dc515deda48110eb89",
+    "gz_sha256": "1382e5089d49489e64166b61bb4ee67bb07a8cc2be69ad005c90d77ad5855da2",
+    "compression_vs_runtime_f32_raw_x": 7.06,
+    "compression_vs_runtime_f32_gz_x": 7.45,
+    "compression_vs_ckpt_f32_gz_x": 7.93,
+    "size_vs_int4_raw_pct": 95.02,
+    "size_vs_int4_gz_pct": 103.31,
+    "rust_pqta_verify": {
+      "file": "models/en-es-it-pt-phoenix2-g128.pqta",
+      "bytes": 35084664,
+      "mode": 2,
+      "tensors": 797,
+      "spqt_tensors": 270,
+      "p1": 0,
+      "p2": 270,
+      "elems": 61944216,
+      "crc_verify_parse_ms": 57.43,
+      "zero_float_dequant_ms": 193.8
+    },
+    "librispeech_en": {
+      "wer_pct": 10.347826086956522,
+      "cer_pct": 4.902274911887216,
+      "err_words": 119,
+      "total_words": 1150,
+      "rtf": 0.021544004074547582,
+      "decode_s": 10.363419999999996,
+      "audio_s": 481.035
+    },
+    "minds14_multi": {
+      "es": {
+        "wer_pct": 14.73,
+        "cer_pct": 8.21,
+        "err_words": 52,
+        "total_words": 353,
+        "rtf": 0.01907,
+        "audio_s": 184.448
+      },
+      "it": {
+        "wer_pct": 9.77,
+        "cer_pct": 4.99,
+        "err_words": 38,
+        "total_words": 389,
+        "rtf": 0.01713,
+        "audio_s": 265.42
+      },
+      "pt": {
+        "wer_pct": 18.1,
+        "cer_pct": 11.39,
+        "err_words": 57,
+        "total_words": 315,
+        "rtf": 0.01647,
+        "audio_s": 180.422
+      }
+    },
+    "pebble_cos": 0.77994,
+    "pebble_snr_db": 3.98,
+    "ls10_cos": 0.88803,
+    "ls10_snr_db": 6.78
+  }
+}

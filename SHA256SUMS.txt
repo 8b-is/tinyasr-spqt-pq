@@ -1,0 +1,14 @@
+# SHA-256 Checksums for eightb/tinyasr-spqt-pq (PQTA01 Release Artifacts)
+# Verify compressed downloads with: sha256sum -c SHA256SUMS.txt
+#
+# Published gzip-compressed PQTA01 archives (models/):
+1382e5089d49489e64166b61bb4ee67bb07a8cc2be69ad005c90d77ad5855da2  models/en-es-it-pt-phoenix2-g128.pqta.gz
+9afe76cde3ae81c7bcf7b44c1ec22ae71feb91a141bf54821472a6fffcac9ca4  models/en-es-it-pt-phoenix2-g64.pqta.gz
+640b383d06ac918be2a22b72b41108a1b410d827cf079e72f6f10033e17bdbe4  models/en-es-it-pt-spqt1-ff-int8.pqta.gz
+99d259f473beed624057cd516cd53c481a7f93785d1487a4070262c49301c9d8  models/en-es-it-pt-fracture-hybrid-g32.pqta.gz
+
+# Expected SHA-256 of decompressed raw .pqta payloads (after `gunzip -k`):
+# 54a01789d422c9927507fc1de340fa33595573f5b72ad4dc515deda48110eb89  en-es-it-pt-phoenix2-g128.pqta
+# 80c80718d2f0d6a978a0ba28cc2d9da37f304604b9488af5a08356ff4f2191db  en-es-it-pt-phoenix2-g64.pqta
+# 34419d275c094761afcc466c278c8e831277f9531142ba9746eba60d38b4f0ee  en-es-it-pt-spqt1-ff-int8.pqta
+# 75c0351b46d9dbd9bc934c465d4dd98f3ca9d070fd6414d2a71083ac94e6f33b  en-es-it-pt-fracture-hybrid-g32.pqta

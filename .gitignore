@@ -1,0 +1,13 @@
+# Build outputs & Python caches
+/target/
+**/__pycache__/
+*.py[cod]
+
+# Upstream clones & HF caches (re-fetched from upstream repos)
+/upstream/
+
+# Large local eval datasets, temp safetensors, and raw audio
+/eval_data/
+
+# Large binary weight artifacts & intermediate eval outputs (published on Hugging Face: eightb/tinyasr-spqt-pq)
+/release_artifacts/

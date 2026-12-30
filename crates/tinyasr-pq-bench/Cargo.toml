@@ -1,0 +1,10 @@
+[package]
+name = "tinyasr-pq-bench"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "Benchmark & verification harness running upstream tinyasr against PQ-VAD, PQTA01 SPQT, and QuantTern"
+
+[dependencies]
+tinyasr = { path = "../../upstream/dkaraush-tinyasr" }
+tinyasr-pq-augment = { path = "../tinyasr-pq-augment" }

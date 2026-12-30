@@ -1,0 +1,57 @@
+# Pinned g8t.is Verified Function Capsules for tinyasr-pq-augment
+# All capsules verified open zero-auth via https://g8t.is/mcp
+# Governance: advisory_only = true, authorizes_device_install = false
+
+[[capsule]]
+id = "075e67d06ade2f4d8c620e43d169fa82"
+name = "crc32"
+signature = "(&[u8])->u32"
+evidence_level = "sample_and_boundary80"
+output_digest_blake3 = "cc409111601b05d07b7e107fbb8390e3"
+boundary_digest_blake3 = "c35776116fc37ada61573d481661b65c2a9fa74407eee9683bcb7b339d8a310a"
+role = "IEEE 802.3 CRC32 (0xEDB88320) container header & payload integrity for PQTA01"
+
+[[capsule]]
+id = "07eff900be763765380dc889fd524985"
+name = "unpack_5_trits_base243"
+signature = "(u8)->[i8;5]"
+evidence_level = "exhaustively_checked(256)"
+output_digest_blake3 = "862195839af1d944082a7746212fa329"
+boundary_digest_blake3 = "8b3a8a9de06b68f7690c2eb4d430ef76637661a7dfeff30d0efd781eb3650375"
+role = "Canonical Base-243 5-trit unpack oracle (0..=242)"
+
+[[capsule]]
+id = "a32f837266521437c9a5ea6b9e1a0890"
+name = "pack_5_trits_base243"
+signature = "([i8;5])->u8"
+evidence_level = "sample_and_boundary80"
+output_digest_blake3 = "8a9c47d14f731d54d178c2eadddfe060"
+boundary_digest_blake3 = "6dd5721472b8420383bfedb8499c8cfd6bc4ade0e85945419156bb6d00c5afcd"
+role = "Canonical Base-243 5-trit packer"
+
+[[capsule]]
+id = "ee7844d114d4b9bfc430118144c64ead"
+name = "mlxquant_tqir_base243_dot5_i64"
+signature = "(u8,i64,i64,i64,i64,i64)->i64"
+evidence_level = "sample_and_boundary80"
+output_digest_blake3 = "336d9e5aa0fa9909ca411a023a57a053"
+boundary_digest_blake3 = "ca6e963850028f75a7ebac3c7590d6528977e2c0eeaaea4f1a2fe7a568234750"
+role = "Branchless reciprocal-multiply Base-243 5-lane ternary dot product"
+
+[[capsule]]
+id = "528f05555b124561d585ae9cb9351587"
+name = "fast_isqrt_u32"
+signature = "(u32)->u32"
+evidence_level = "sample_and_boundary80"
+output_digest_blake3 = "24ea1212ef9a9f9b2eddb78a9e8d818b"
+boundary_digest_blake3 = "9831019379873976f4d28164750cb56b5760b18a912a9b9317bc8c6133964d9d"
+role = "Fast integer square root for RMS/energy computation"
+
+[[capsule]]
+id = "2da3790ba6a364d2e18ed496729c339c"
+name = "log2_q5_u64"
+signature = "(u64)->i32"
+evidence_level = "sample_and_boundary80"
+output_digest_blake3 = "db9aabfdb4de4be80bc953bed466c2e2"
+boundary_digest_blake3 = "fb039e8bdc2a15d6b1a676819a1e9b5709027de9c854a1f657235630ebdfdf06"
+role = "Piecewise-linear Q5 log2 for integer dB/surprisal metrics"

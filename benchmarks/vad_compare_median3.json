@@ -1,0 +1,51 @@
+{
+  "total_audio_s": 465.195,
+  "speech_audio_s": 145.195,
+  "silence_pct": 68.79,
+  "silero_vad_only_ms": 238.47,
+  "pq_vad_only_ms": 112.03,
+  "vad_stage_speedup_x": 2.13,
+  "silero_chunks_ungated": 14537,
+  "silero_chunks_after_pq_gate": 4802,
+  "silero_chunk_skip_pct": 66.97,
+  "silero_active_chunks": 3752,
+  "pq_vad_active_frames": 9213,
+  "pq_vad_total_frames": 29074,
+  "segments_woken": 16,
+  "e2e_ungated_ms": 2206.91,
+  "e2e_pq_gated_ms": 2053.4,
+  "e2e_speedup_x": 1.061,
+  "baseline_words": 328,
+  "pq_gated_words": 332,
+  "pebble_tts_silero_max_prob": 0.9982,
+  "silero_vad_only_ms_all3": [
+    238.47,
+    234.26,
+    239.0
+  ],
+  "pq_vad_only_ms_all3": [
+    112.03,
+    107.88,
+    112.69
+  ],
+  "vad_stage_speedup_x_all3": [
+    2.13,
+    2.17,
+    2.12
+  ],
+  "e2e_ungated_ms_all3": [
+    2156.71,
+    2223.09,
+    2206.91
+  ],
+  "e2e_pq_gated_ms_all3": [
+    2031.78,
+    2053.4,
+    2106.66
+  ],
+  "e2e_speedup_x_all3": [
+    1.061,
+    1.083,
+    1.048
+  ]
+}
